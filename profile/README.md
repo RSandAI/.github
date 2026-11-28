@@ -1,6 +1,6 @@
 # RSandAI: Remote Sensing and Artificial Intelligence Group GitHub Page
 
-This GitHub page contains outputs of GeoAI research conducted under the supervision of Prof. Dr. Elif SERTEL at Istanbul Technical University. 
+This GitHub page contains outputs of GeoAI research conducted under the supervision of Prof. Dr. Elif SERTEL. 
 
 We  have been sharing repos of our ongoing activities that include our codes and papers on Geospatial Artificial Intelligence topic specifically on Remote Sensing Data and Historical Maps.
 
@@ -9,6 +9,8 @@ We have been collaborating with several researchers including Academics, Master/
 You can also reach us from "remotesensingandai@gmail.com" or directly e-mail to Prof. Sertel from "sertele@itu.edu.tr".
 
 # Published Articles and Papers
+
+ Peijuan Wang, Samet Aksoy, Elif Sertel. (2026). A Benchmark Dataset for Landsat-to-Sentinel Image Generation Using Deep Learning-Driven Super-Resolution Techniques. Advances in Space Research, 77 (6). https://doi.org/10.1016/j.asr.2026.01.049
 
  İlmak, D., Bakirman, T., & Sertel, E. (2025). Exploring You Only Look Once v8 and v9 for efficient airplane detection in very high resolution remote sensing imagery. Engineering Applications of Artificial Intelligence, 160(Part A), 111854. https://doi.org/10.1016/j.engappai.2025.111854
 
